@@ -1,0 +1,4 @@
+google-adk>=1.14.0
+google-cloud-firestore>=2.16.0
+python-dotenv>=1.0.0
+mcp-server-fetch>=0.1.0
